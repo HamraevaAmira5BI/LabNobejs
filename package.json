@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/HamraevaAmira5BI/LabNobejs/issues"
   },
-  "homepage": "https://github.com/HamraevaAmira5BI/LabNobejs#readme"
+  "homepage": "https://github.com/HamraevaAmira5BI/LabNobejs#readme",
+  "dependencies": {
+    "ms": "^2.1.3"
+  }
 }
