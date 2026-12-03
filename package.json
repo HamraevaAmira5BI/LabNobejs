@@ -1,0 +1,21 @@
+{
+  "name": "labnobejs",
+  "version": "1.0.0",
+  "description": "lavoro nella classe",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HamraevaAmira5BI/LabNobejs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/HamraevaAmira5BI/LabNobejs/issues"
+  },
+  "homepage": "https://github.com/HamraevaAmira5BI/LabNobejs#readme"
+}
